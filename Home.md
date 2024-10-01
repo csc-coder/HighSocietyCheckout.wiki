@@ -2,15 +2,14 @@ Willkommen im HighSocietyCheckout wiki!
 
 # Testplan
 
-1. scan-Page
+A - Aktion. Was der User tun muss
+R - Reaktion der App
+T - erwartete Reaktion(en)
 
-Aktion
-- app starten 
-Reaktion
-- "Scan Tag" erscheint
-Aktion
-- tag scannen
-
-Test:
-- bei leerem Tag: registrierung muss erscheinen
-- bei beschriebenem Tag: Erntescreen erscheint
+1. Screen: Scan
+- A: app starten 
+- R: "Scan Tag" erscheint
+- A: tag scannen
+- T: 
+-- bei leerem Tag: registrierung muss erscheinen
+-- bei beschriebenem Tag: Erntescreen erscheint
